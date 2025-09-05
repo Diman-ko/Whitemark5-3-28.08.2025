@@ -1,0 +1,61 @@
+.advantages {
+    padding: 0;
+    margin: 0 0 80px;
+}
+
+.advantages__wrapper {
+    display: grid;
+    grid-template-columns: 420px 360px;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 220px;
+    padding: 0 170px;
+}
+
+.advantages__heading {
+    grid-column: 1 / 3;
+    padding: 0;
+    margin: 0 0 80px;
+    font-family: Ardeco, "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 160px;
+    line-height: 140px;
+    letter-spacing: -0.02em;
+    color: #204186;
+}
+
+
+.advantages__content {
+    grid-column: 1 / 2;
+}
+
+
+.advantages__heading-more {
+    font-family: Ardeco, "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 50px;
+    text-transform: uppercase;
+    color: #204186;
+    margin: 0;
+}
+
+.advantages__list {
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+}
+
+.advantages__item {
+    padding: 0;
+    margin: 0 0 36px;
+}
+
+.advantages__link {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}

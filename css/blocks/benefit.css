@@ -13,6 +13,17 @@
   background-image: url("../../images/image-apartment.jpg");
 }
 
+.benefit--silence-privacy {
+  order: 1; /* Перемещаем картинку в левую колонку */
+  border-radius: 180px 180px 0 0;
+  background-image: url("../../images/image_silence-privacy.png");
+}
+
+.benefit--advantages {
+  border-radius: 180px 180px 0 0;
+  background-image: url("../../images/image_advantages.png");
+}
+
 .benefit__number {
   font-family: "Ardeco", "Arial", sans-serif;
   margin: 0 0 16px;

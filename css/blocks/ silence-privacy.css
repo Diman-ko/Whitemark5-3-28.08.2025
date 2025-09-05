@@ -1,0 +1,72 @@
+.silence-privacy {
+    margin: 0 0 80px;
+    padding: 0;
+}
+
+.silence-privacy__wrapper {
+    display: grid;
+    grid-template-columns: 360px 420px;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 220px;
+    padding: 0 170px;
+}
+
+.silence-privacy__content {
+    order: 2; /* Перемещаем контент в правую колонку */
+}
+
+.silence-privacy__heading {
+    font-family: Ardeco, "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 60px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin: 0 0 24px;
+}
+
+.silence-privacy__description {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 22px;
+    color: #FFFFFF;
+    margin: 0 0 16px;
+}
+
+.silence-privacy__text {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 22px;
+    color: #FFFFFF;
+    margin: 0 0 16px;
+}
+
+
+.silence-privacy__list {
+    padding: 0;
+    margin: 0 0 32px 16px;
+}
+
+.silence-privacy__list-item {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 22px;
+    color: #FFFFFF;
+}
+
+.silence-privacy__btn {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.silence-privacy__btn-text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    color: #FFFFFF;
+    text-align: center;
+}

@@ -1,0 +1,15 @@
+.true-beauty__heading {
+    font-family: Ardeco,  "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 60px;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0 0 24px;
+}
+
+.true-beauty__image {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
