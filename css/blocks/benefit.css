@@ -11,17 +11,23 @@
 
 .benefit--apartment {
   background-image: url("../../images/image-apartment.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 .benefit--silence-privacy {
   order: 1; /* Перемещаем картинку в левую колонку */
   border-radius: 180px 180px 0 0;
   background-image: url("../../images/image_silence-privacy.png");
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 .benefit--advantages {
   border-radius: 180px 180px 0 0;
   background-image: url("../../images/image_advantages.png");
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 .benefit__number {
